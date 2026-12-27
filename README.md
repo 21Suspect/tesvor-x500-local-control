@@ -98,8 +98,9 @@ Restore with `scripts/restore_original.sh` (chip in bootloader mode).
 
 ### 5. Configure and build the firmware
 ```bash
-cd esphome
-cp secrets.yaml.example secrets.yaml       # edit: Wi-Fi name/password (2.4 GHz!), web login
+./scripts/setup_secrets.sh                   # asks for Wi-Fi name + password, generates the other passwords
+cd esphome   # (run the script from the repo root: ./scripts/setup_secrets.sh, then cd esphome)
+# manual alternative: cp secrets.yaml.example secrets.yaml and edit it
 python3 patch.py                           # optional: regenerates tesvor-x500-web.yaml from orig.yaml
 esphome compile tesvor-x500-web.yaml       # first run downloads the toolchain, a few minutes
 ```
