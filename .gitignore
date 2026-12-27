@@ -1,0 +1,9 @@
+# secrets and private data - never commit
+esphome/secrets.yaml
+backup/
+*.bin
+*.shortcut
+siri-kurzbefehle.txt
+.esphome/
+venv*/
+__pycache__/
